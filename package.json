@@ -1,0 +1,6 @@
+{
+  "name": "internet-chatbot-proxy",
+  "version": "1.0.0",
+  "description": "Claude API 프록시 서버 for 아임웹 채팅봇",
+  "private": true
+}
